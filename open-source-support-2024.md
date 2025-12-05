@@ -11,6 +11,8 @@ We remain steadfast in our dedication to fostering a thriving, innovative open-s
 - [lnav](#lnav-log-file-navigator)
 - [Healthchecks](#healthchecks-)
 - [Password Pusher](#password-pusher)
+- [Continuation of open-source support](#continuation-of-open-source-support)
+- [A call to action](#a-call-to-action)
 
 ## Caddy
 
@@ -60,7 +62,7 @@ The self-hosted option ensures complete control over password delivery, offering
 
 Follow the latest updates on [Password Pusher's X (Twitter) feed](https://x.com/pwpush), where Peter shares news and insights about this lightweight yet robust solution for secure password distribution.
 
-## Continuation of open-source support in 2024 and beyond
+## Continuation of open-source support
 
 We will continue to actively support incredible open-source projects in the following years. We believe in the sustainability, growth, and innovative potential of open source, and will remain dedicated contributors to this invaluable ecosystem.
 
