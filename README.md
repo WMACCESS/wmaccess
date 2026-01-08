@@ -53,6 +53,7 @@ For detailed information on the developers or projects we have supported, please
 - [Open-source support in 2023](open-source-support-2023.md)
 - [Open-source support in 2024](open-source-support-2024.md)
 - [Open-source support in 2025](open-source-support-2025.md)
+- [Open-source support in 2026](open-source-support-2026.md)
 
 ## 📣 A call to action
 
